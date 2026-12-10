@@ -3,7 +3,7 @@
 
 package:
   name: r-mlr3misc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 09481b590a86aeae64ebe81fa460499ccbc6a1f0753135192edefdc6d964da60
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
